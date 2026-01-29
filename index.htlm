@@ -2,11 +2,11 @@
 <html>
 <head>
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Metacom</title>
+    <title>NEWSPAPER</title>
     <meta charset="utf-8">
     <style>
         body { 
-            font-family: Arial; 
+            font-family: Baskerville Old Face; 
             max-width: 800px; 
             margin: auto; 
             padding: 20px; 
